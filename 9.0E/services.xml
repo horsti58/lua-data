@@ -74,7 +74,7 @@
 			<S i="0726" f="4" s="1" t="1" n="SISAL 3"/>
 			<S i="0730" f="4" s="1" t="1" n="SISAL 4"/>
 			<S i="073a" f="4" s="1" t="1" n="SISAL 5"/>
-			<S i="0744" f="1" s="0" t="16" n="Euronews"/>
+			<S i="0744" f="4" s="0" t="16" n="Euronews"/>
 			<S i="074e" f="4" s="0" t="1" n="Italy Service 3"/>
 			<S i="0762" f="4" s="0" t="1" n="Italy Service 5"/>
 			<S i="0776" f="2" s="0" t="1" n="Mandarin TV"/>
@@ -123,28 +123,28 @@
 			<S i="0017" f="4" s="0" t="16" n="RTB TV"/>
 			<S i="0018" f="4" s="0" t="1" n="RTB Radio"/>
 			<S i="0019" f="4" s="0" t="16" n="RTI1"/>
-			<S i="001e" f="1" s="0" t="16" n="Tele Sahel"/>
+			<S i="001e" f="4" s="0" t="16" n="Tele Sahel"/>
 			<S i="0065" f="2" s="0" t="16" n="TFM Senegal"/>
 			<S i="0066" f="2" s="0" t="2" n="RFM Senegal"/>
 			<S i="0067" f="4" s="1" t="16" n="JimJam ME"/>
 			<S i="0068" f="4" s="1" t="16" n="JimJam PE"/>
 			<S i="0073" f="4" s="1" t="1f" n="Rai Africa"/>
 			<S i="0074" f="4" s="0" t="16" n="BTV"/>
-			<S i="0078" f="1" s="0" t="2" n="AFN Atlantic Eagle"/>
-			<S i="0087" f="1" s="0" t="2" n="Aviano Eagle"/>
-			<S i="0088" f="1" s="0" t="2" n="Bavaria Eagle"/>
-			<S i="0089" f="1" s="0" t="2" n="Benelux Eagle"/>
-			<S i="008a" f="1" s="0" t="2" n="Incirlik Eagle"/>
-			<S i="008b" f="1" s="0" t="2" n="Kaiserslautern Eagle"/>
-			<S i="008c" f="1" s="0" t="2" n="Naples Eagle"/>
-			<S i="008d" f="1" s="0" t="2" n="Rota Eagle"/>
-			<S i="008e" f="1" s="0" t="2" n="Souda Bay Eagle"/>
-			<S i="008f" f="1" s="0" t="2" n="Spangdahlem Eagle"/>
-			<S i="0090" f="1" s="0" t="2" n="Stuttgart Eagle"/>
-			<S i="0091" f="1" s="0" t="2" n="Vicenza Eagle"/>
-			<S i="0092" f="1" s="0" t="2" n="Weisbaden Eagle"/>
-			<S i="0093" f="1" s="0" t="2" n="Bahrain"/>
-			<S i="0094" f="1" s="0" t="2" n="Sembach Afternoon Radio"/>
+			<S i="0078" f="4" s="0" t="2" n="AFN Atlantic Eagle"/>
+			<S i="0087" f="4" s="0" t="2" n="Aviano Eagle"/>
+			<S i="0088" f="4" s="0" t="2" n="Bavaria Eagle"/>
+			<S i="0089" f="4" s="0" t="2" n="Benelux Eagle"/>
+			<S i="008a" f="4" s="0" t="2" n="Incirlik Eagle"/>
+			<S i="008b" f="4" s="0" t="2" n="Kaiserslautern Eagle"/>
+			<S i="008c" f="4" s="0" t="2" n="Naples Eagle"/>
+			<S i="008d" f="4" s="0" t="2" n="Rota Eagle"/>
+			<S i="008e" f="4" s="0" t="2" n="Souda Bay Eagle"/>
+			<S i="008f" f="4" s="0" t="2" n="Spangdahlem Eagle"/>
+			<S i="0090" f="4" s="0" t="2" n="Stuttgart Eagle"/>
+			<S i="0091" f="4" s="0" t="2" n="Vicenza Eagle"/>
+			<S i="0092" f="4" s="0" t="2" n="Weisbaden Eagle"/>
+			<S i="0093" f="4" s="0" t="2" n="Bahrain"/>
+			<S i="0094" f="4" s="0" t="2" n="Sembach Afternoon Radio"/>
 			<S i="00e9" f="4" s="0" t="19" n="EBSHD"/>
 			<S i="01b1" f="4" s="0" t="19" n="EBS+HD"/>
 		</TS>
@@ -181,22 +181,22 @@
 			<S i="0065" f="4" s="0" t="19" n="M1 HD"/>
 			<S i="0066" f="4" s="0" t="19" n="M2 HD"/>
 			<S i="0067" f="4" s="0" t="19" n="Duna HD"/>
-			<S i="0068" f="4" s="0" t="19" n="M4 Sport HD"/>
+			<S i="0068" f="4" s="1" t="19" n="M4 Sport HD"/>
 			<S i="0069" f="4" s="0" t="19" n="Duna World HD"/>
-			<S i="006a" f="4" s="1" t="19" n="M5 HD"/>
-			<S i="006f" f="4" s="1" t="19" n="M1 HD (Europa)"/>
-			<S i="0070" f="4" s="1" t="19" n="M2 HD (Europa)"/>
-			<S i="0071" f="4" s="1" t="19" n="Duna HD (Europa)"/>
-			<S i="0072" f="4" s="1" t="19" n="M4 Sport HD (Europa)"/>
-			<S i="0073" f="4" s="1" t="19" n="Duna World HD (Europa)"/>
-			<S i="0074" f="4" s="1" t="19" n="M5 HD (Europa)"/>
+			<S i="006a" f="4" s="0" t="19" n="M5 HD"/>
+			<S i="006f" f="4" s="0" t="19" n="M1 HD (Europa)"/>
+			<S i="0070" f="4" s="0" t="19" n="M2 HD (Europa)"/>
+			<S i="0071" f="4" s="0" t="19" n="Duna HD (Europa)"/>
+			<S i="0072" f="4" s="0" t="19" n="M4 Sport HD (Europa)"/>
+			<S i="0073" f="4" s="0" t="19" n="Duna World HD (Europa)"/>
+			<S i="0074" f="4" s="0" t="19" n="M5 HD (Europa)"/>
 			<S i="0097" f="4" s="0" t="2" n="Kossuth Radio (AAC)"/>
 			<S i="0098" f="4" s="0" t="2" n="Petofi Radio (AAC)"/>
 			<S i="0099" f="4" s="0" t="2" n="Bartok Radio (AAC)"/>
 			<S i="009a" f="4" s="0" t="2" n="Nemzetisegi Radio (AAC)"/>
 			<S i="009b" f="4" s="0" t="2" n="Parlamenti Radio (AAC)"/>
 			<S i="009c" f="4" s="0" t="2" n="Danko Radio (AAC)"/>
-			<S i="009d" f="1" s="0" t="2" n="NSR (AAC)"/>
+			<S i="009d" f="3" s="0" t="2" n="NSR (AAC)"/>
 			<S i="009e" f="4" s="0" t="2" n="Katolikus Radio (AAC)"/>
 			<S i="00a1" f="4" s="0" t="2" n="Kossuth Radio (L2)"/>
 			<S i="00a2" f="4" s="0" t="2" n="Petofi Radio (L2)"/>
@@ -253,12 +253,12 @@
 			<S i="0278" f="1" s="0" t="1" n="Euronews Russia"/>
 		</TS>
 		<TS id="1900" on="009c" frq="11996000" inv="2" sr="27500000" fec="3" pol="1" mod="0" sys="0">
-			<S i="026b" f="1" s="0" t="1" n="CCTV-4"/>
-			<S i="026c" f="1" s="0" t="1" n="CGTN-E"/>
-			<S i="026d" f="1" s="0" t="1" n="CGTN-R"/>
-			<S i="026e" f="1" s="0" t="1" n="CGTN-A"/>
-			<S i="026f" f="1" s="0" t="1" n="CGTN Documentary"/>
-			<S i="0277" f="1" s="0" t="1" n="EDM FM"/>
+			<S i="026b" f="4" s="0" t="1" n="CCTV-4"/>
+			<S i="026c" f="4" s="0" t="1" n="CGTN-E"/>
+			<S i="026d" f="4" s="0" t="1" n="CGTN-R"/>
+			<S i="026e" f="4" s="0" t="1" n="CGTN-A"/>
+			<S i="026f" f="4" s="0" t="1" n="CGTN Documentary"/>
+			<S i="0277" f="4" s="0" t="1" n="EDM FM"/>
 		</TS>
 		<TS id="1964" on="009c" frq="12015000" inv="2" sr="27500000" fec="2" pol="0" mod="9" sys="1">
 			<S i="0196" f="4" s="1" t="19" n="SUPER RTL HD"/>
@@ -268,27 +268,29 @@
 			<S i="01a3" f="4" s="1" t="19" n="Comedy Central HD"/>
 			<S i="01a4" f="4" s="1" t="19" n="Disney Channel HD"/>
 			<S i="01a5" f="4" s="0" t="16" n="NICK/CC+1"/>
-			<S i="ee48" f="4" s="1" t="b" n="TC ATV 2"/>
+			<S i="2af8" f="1" s="0" t="1" n="11000"/>
+			<S i="ee48" f="2" s="1" t="b" n="TC ATV 2"/>
+			<S i="fffe" f="1" s="0" t="1" n="65534"/>
 		</TS>
 		<TS id="19c8" on="009e" frq="12034000" inv="2" sr="27500000" fec="3" pol="1" mod="9" sys="1">
 			<S i="00ca" f="4" s="0" t="19" n="M6"/>
 			<S i="00cc" f="4" s="0" t="19" n="6TER"/>
 			<S i="00cd" f="4" s="0" t="19" n="W9"/>
 			<S i="00ce" f="2" s="1" t="19" n="MCM TOP"/>
-			<S i="015f" f="1" s="0" t="1" n="TELE CONGO HD"/>
-			<S i="0160" f="4" s="0" t="1" n="RADIO CONGO"/>
+			<S i="015f" f="3" s="0" t="1" n="TELE CONGO HD"/>
+			<S i="0160" f="2" s="0" t="1" n="RADIO CONGO"/>
 			<S i="0161" f="4" s="0" t="1" n="PHOENIX INFO NEWS"/>
 			<S i="0162" f="4" s="0" t="16" n="ORTM"/>
 			<S i="0163" f="2" s="0" t="16" n="TV SAHEL"/>
 			<S i="0164" f="2" s="0" t="2" n="La Voix Du Sahel"/>
 		</TS>
 		<TS id="0002" on="00aa" frq="12054000" inv="2" sr="27500000" fec="2" pol="0" mod="9" sys="1">
-			<S i="03e9" f="4" s="1" t="1" n="AEK SL Pass"/>
+			<S i="03e9" f="4" s="1" t="1" n="MAD Vibes"/>
 			<S i="03eb" f="4" s="1" t="1" n="MagentaSport6"/>
 			<S i="03ed" f="4" s="1" t="1" n="ΒΟΥΛΗ HD"/>
 			<S i="03f1" f="4" s="1" t="1" n="Novasports1HD"/>
 			<S i="03f4" f="4" s="1" t="1" n="4E"/>
-			<S i="03f6" f="4" s="1" t="1" n="TEST 22"/>
+			<S i="03f6" f="4" s="1" t="1" n="NFL Network"/>
 			<S i="0406" f="4" s="1" t="1" n="ANT1 HD"/>
 			<S i="040f" f="4" s="1" t="1" n="MagentaSport4"/>
 			<S i="0415" f="4" s="1" t="1" n="ONE Channel HD"/>
@@ -322,7 +324,7 @@
 			<S i="03fb" f="4" s="1" t="1" n="Promo HD"/>
 			<S i="03fc" f="4" s="1" t="1" n="Novasportsextra4HD"/>
 			<S i="040e" f="4" s="1" t="1" n="FX"/>
-			<S i="041c" f="4" s="1" t="1" n="POP UP TEST HD"/>
+			<S i="041c" f="4" s="1" t="1" n="MagentaCinemaChristmas"/>
 			<S i="0455" f="4" s="1" t="1" n="MagentaSport5"/>
 			<S i="0462" f="4" s="1" t="1" n="Novasports Prime HD"/>
 			<S i="0463" f="4" s="1" t="1" n="Κρήτη Νέα Τηλεόραση"/>
@@ -343,12 +345,12 @@
 			<S i="040c" f="4" s="1" t="1" n="Smile TV"/>
 			<S i="0413" f="4" s="1" t="1" n="ALPHA HD"/>
 			<S i="0416" f="4" s="1" t="1" n="MagentaSeries1"/>
-			<S i="041b" f="4" s="1" t="1" n="TEST 10"/>
-			<S i="0420" f="1" s="1" t="1" n="TEST 11"/>
+			<S i="041b" f="4" s="1" t="1" n="MagentaSport1League"/>
+			<S i="0420" f="4" s="1" t="1" n="MagentaSport2League"/>
 			<S i="042e" f="4" s="1" t="1" n="Disney Channel"/>
 			<S i="042f" f="4" s="1" t="1" n="MagentaSportHighlights"/>
 			<S i="0441" f="4" s="1" t="1" n="ΣΚΑΪ HD"/>
-			<S i="0448" f="4" s="1" t="1" n="ΟΛΥΜΠΙΑΚΟΣ SL Pass"/>
+			<S i="0448" f="4" s="1" t="1" n="MAD Rewind"/>
 			<S i="044b" f="4" s="1" t="1" n="STAR HD"/>
 			<S i="044f" f="4" s="1" t="1" n="Novasports4HD"/>
 			<S i="045b" f="4" s="1" t="1" n="Viasat History HD"/>
@@ -365,7 +367,7 @@
 		</TS>
 		<TS id="0005" on="00aa" frq="12284000" inv="2" sr="27500000" fec="2" pol="0" mod="9" sys="1">
 			<S i="03ec" f="4" s="1" t="1" n="Sirina TV HD"/>
-			<S i="03ef" f="4" s="1" t="1" n="TEST 5"/>
+			<S i="03ef" f="4" s="1" t="1" n="Novasports2 League HD"/>
 			<S i="03f0" f="4" s="1" t="1" n="MagentaCinema1"/>
 			<S i="03f2" f="4" s="1" t="1" n="ducktv"/>
 			<S i="03f3" f="4" s="1" t="1" n="PPV TST2"/>
@@ -382,7 +384,7 @@
 			<S i="0442" f="4" s="1" t="1" n="Blue Hustler"/>
 			<S i="0447" f="4" s="1" t="1" n="MagentaSport1"/>
 			<S i="0456" f="4" s="1" t="1" n="TEST 9"/>
-			<S i="045d" f="4" s="1" t="1" n="TEST 12"/>
+			<S i="045d" f="4" s="1" t="1" n="MagentaSport3League"/>
 		</TS>
 		<TS id="0006" on="00aa" frq="12399000" inv="2" sr="27500000" fec="2" pol="0" mod="9" sys="1">
 			<S i="03f7" f="4" s="1" t="1" n="MagentaSport2"/>
@@ -407,7 +409,7 @@
 			<S i="0446" f="4" s="1" t="1" n="MagentaCinema3"/>
 			<S i="044d" f="4" s="1" t="1" n="MagentaSport8"/>
 			<S i="044e" f="4" s="1" t="1" n="Novasports Start HD"/>
-			<S i="0450" f="4" s="1" t="1" n="TEST 7"/>
+			<S i="0450" f="4" s="1" t="1" n="Novasports1 League HD"/>
 			<S i="045e" f="2" s="1" t="1" n="TRT"/>
 		</TS>
 		<TS id="0007" on="00aa" frq="12475000" inv="2" sr="27500000" fec="2" pol="0" mod="9" sys="1">
@@ -421,7 +423,7 @@
 			<S i="0444" f="4" s="1" t="1" n="Novasportsextra2HD"/>
 			<S i="0457" f="4" s="1" t="1" n="ATTICA TV"/>
 			<S i="045c" f="4" s="1" t="1" n="CENTER TV"/>
-			<S i="045e" f="1" s="1" t="1" n="TEST 13"/>
+			<S i="045e" f="4" s="1" t="1" n="MagentaSport4League"/>
 			<S i="0468" f="4" s="1" t="1" n="Museum TV"/>
 			<S i="046a" f="4" s="1" t="1" n="Sky News"/>
 			<S i="046f" f="4" s="1" t="1" n="MyZen TV"/>

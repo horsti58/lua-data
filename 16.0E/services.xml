@@ -38,9 +38,9 @@
 		</TS>
 		<TS id="4f4c" on="016e" frq="10762000" inv="2" sr="30000000" fec="10" pol="0" mod="9" sys="1">
 			<S i="026c" f="4" s="0" t="9" n="DGA-OTT200S"/>
-			<S i="02da" f="1" s="0" t="16" n="CNA TV"/>
-			<S i="0316" f="1" s="0" t="16" n="Fax News"/>
-			<S i="038e" f="1" s="0" t="16" n="ATV"/>
+			<S i="02da" f="4" s="0" t="16" n="CNA TV"/>
+			<S i="0316" f="4" s="0" t="16" n="Fax News"/>
+			<S i="038e" f="4" s="0" t="16" n="ATV"/>
 			<S i="03e8" f="4" s="0" t="16" n="RTK-1"/>
 			<S i="0410" f="4" s="0" t="16" n="Bang Bang"/>
 			<S i="0424" f="4" s="0" t="16" n="EXP shkence"/>
@@ -51,8 +51,8 @@
 			<S i="049c" f="2" s="0" t="1" n="RTV Ora"/>
 			<S i="04b0" f="2" s="0" t="1" n="Klan Kosova"/>
 			<S i="04d8" f="4" s="0" t="16" n="News 24"/>
-			<S i="04ec" f="4" s="0" t="16" n="X1"/>
-			<S i="0550" f="1" s="0" t="16" n="RTV21M"/>
+			<S i="04ec" f="4" s="0" t="16" n="VIXEN"/>
+			<S i="0550" f="4" s="0" t="16" n="RTV21M"/>
 			<S i="0578" f="4" s="0" t="19" n="T HD"/>
 			<S i="058c" f="4" s="0" t="19" n="SS-7 HD"/>
 			<S i="05a0" f="4" s="0" t="19" n="Ora News HD"/>
@@ -60,23 +60,24 @@
 			<S i="05dc" f="4" s="0" t="19" n="Film Aksion HD"/>
 			<S i="05f0" f="4" s="0" t="19" n="Top News HD"/>
 			<S i="0604" f="4" s="0" t="19" n="Top Channel HD"/>
-			<S i="0640" f="1" s="0" t="16" n="Melody.TV"/>
+			<S i="0640" f="4" s="0" t="16" n="Melody.TV"/>
 			<S i="0708" f="4" s="0" t="2" n="Top Albania Radio"/>
 			<S i="071c" f="4" s="0" t="2" n="Top Gold Radio"/>
-			<S i="0726" f="1" s="0" t="2" n="My Music Radio"/>
+			<S i="0726" f="4" s="0" t="2" n="My Music Radio"/>
 			<S i="1342" f="4" s="0" t="19" n="Film Komedi HD"/>
 			<S i="139c" f="4" s="0" t="19" n="Dorcel TV HD"/>
 			<S i="13a1" f="4" s="0" t="19" n="Dorcel TV HD"/>
 			<S i="1432" f="3" s="0" t="19" n="Big Brother VIP 1"/>
 			<S i="1450" f="3" s="0" t="19" n="Big Brother VIP 2"/>
-			<S i="1f4a" f="1" s="0" t="9" n="DGA-Z200S"/>
+			<S i="1f4a" f="4" s="0" t="9" n="DGA-Z200S"/>
 		</TS>
-		<TS id="5014" on="016e" frq="10804000" inv="2" sr="30000000" fec="2" pol="0" mod="9" sys="1">
+		<TS id="5014" on="016e" frq="10804000" inv="2" sr="29950000" fec="2" pol="0" mod="9" sys="1">
 			<S i="0264" f="4" s="0" t="9" n="DGA-Z100S"/>
 			<S i="026a" f="4" s="0" t="9" n="ODS-4000H"/>
 			<S i="026b" f="4" s="0" t="9" n="DGA-i100S"/>
 			<S i="027a" f="4" s="0" t="9" n="OTA SMIT MSD"/>
 			<S i="0399" f="2" s="0" t="2" n="My Music Radio"/>
+			<S i="065e" f="1" s="0" t="16" n="Klan Nostalgji"/>
 			<S i="07d0" f="4" s="0" t="19" n="Euronews Albania"/>
 			<S i="07da" f="4" s="0" t="19" n="Klan TV HD"/>
 			<S i="07e4" f="4" s="0" t="19" n="SS-5 HD"/>
@@ -101,16 +102,16 @@
 			<S i="1216" f="4" s="0" t="19" n="Top Radio TV"/>
 			<S i="1324" f="4" s="0" t="19" n="Film Autor HD"/>
 			<S i="1342" f="2" s="0" t="19" n="BB VIP Kosova 2"/>
-			<S i="13ba" f="1" s="0" t="19" n="Tring Sport 1 HD"/>
+			<S i="13ba" f="4" s="0" t="19" n="Tring Sport 1 HD"/>
 			<S i="13d8" f="2" s="0" t="19" n="KTV"/>
-			<S i="146e" f="1" s="0" t="19" n="Tring Sport 2 HD"/>
-			<S i="148c" f="1" s="0" t="19" n="Tring Sport 3 HD"/>
+			<S i="146e" f="4" s="0" t="19" n="Tring Sport 2 HD"/>
+			<S i="148c" f="4" s="0" t="19" n="Tring Sport 3 HD"/>
 		</TS>
-		<TS id="50dc" on="016e" frq="10845000" inv="2" sr="30000000" fec="10" pol="0" mod="9" sys="1">
+		<TS id="50dc" on="016e" frq="10845000" inv="2" sr="30000000" fec="2" pol="0" mod="9" sys="1">
 			<S i="0064" f="4" s="0" t="16" n="RTV21"/>
-			<S i="0190" f="1" s="0" t="16" n="KTV"/>
-			<S i="029e" f="1" s="0" t="16" n="In-TV"/>
-			<S i="03ac" f="4" s="0" t="16" n="PRO1"/>
+			<S i="0190" f="4" s="0" t="16" n="KTV"/>
+			<S i="029e" f="4" s="0" t="16" n="In-TV"/>
+			<S i="03ac" f="2" s="0" t="16" n="PRO1"/>
 			<S i="03e9" f="4" s="0" t="19" n="GOLD HD"/>
 			<S i="03ea" f="4" s="0" t="19" n="MAX HD"/>
 			<S i="03eb" f="4" s="0" t="19" n="DigitALB 20"/>
@@ -122,17 +123,17 @@
 			<S i="03ff" f="4" s="0" t="16" n="Scan TV"/>
 			<S i="05e6" f="4" s="0" t="16" n="Arta TV"/>
 			<S i="0604" f="4" s="0" t="16" n="MCN TV"/>
-			<S i="06b8" f="1" s="0" t="16" n="Premium Channel"/>
+			<S i="06b8" f="4" s="0" t="16" n="Premium Channel"/>
 			<S i="076c" f="2" s="0" t="16" n="Panorama TV"/>
 			<S i="0e74" f="4" s="0" t="19" n="Travel Channel HD"/>
 			<S i="1040" f="4" s="0" t="16" n="STAR PLUS TV"/>
 			<S i="1108" f="4" s="0" t="16" n="Dukagjini"/>
 			<S i="116c" f="4" s="0" t="16" n="STAR Movies"/>
-			<S i="1360" f="1" s="0" t="19" n="Tring Sport News"/>
-			<S i="14e6" f="1" s="0" t="19" n="Tring Sport 6 HD"/>
-			<S i="1504" f="1" s="0" t="19" n="Tring Sport 7 HD"/>
+			<S i="1360" f="4" s="0" t="19" n="Tring Sport News"/>
+			<S i="14e6" f="4" s="0" t="19" n="Tring Sport 6 HD"/>
+			<S i="1504" f="4" s="0" t="19" n="Tring Sport 7 HD"/>
 		</TS>
-		<TS id="51a4" on="016e" frq="10887000" inv="2" sr="30000000" fec="10" pol="0" mod="9" sys="1">
+		<TS id="51a4" on="016e" frq="10887000" inv="2" sr="30000000" fec="2" pol="0" mod="9" sys="1">
 			<S i="0334" f="4" s="0" t="16" n="T7"/>
 			<S i="038e" f="2" s="0" t="16" n="ATV"/>
 			<S i="03eb" f="2" s="0" t="16" n="STV Folk"/>
@@ -147,7 +148,7 @@
 			<S i="0514" f="4" s="0" t="16" n="Zico TV"/>
 			<S i="0532" f="4" s="0" t="16" n="First Channel"/>
 			<S i="0550" f="2" s="0" t="16" n="RTV21M"/>
-			<S i="056e" f="1" s="0" t="16" n="Nat Geo"/>
+			<S i="056e" f="4" s="0" t="16" n="Nat Geo"/>
 			<S i="0622" f="4" s="0" t="16" n="ALBUK TV"/>
 			<S i="0c80" f="4" s="0" t="16" n="MTV Europe"/>
 			<S i="0ca8" f="4" s="0" t="19" n="Playboy TV HD"/>
@@ -157,12 +158,14 @@
 			<S i="10f4" f="4" s="0" t="16" n="Kanal 10"/>
 			<S i="111c" f="4" s="0" t="16" n="Alsat M"/>
 			<S i="125c" f="4" s="0" t="19" n="Animal Planet HD"/>
-			<S i="1306" f="1" s="0" t="19" n="Vizion Plus HD"/>
-			<S i="13d8" f="1" s="0" t="19" n="Klan Kosova HD"/>
-			<S i="14aa" f="1" s="0" t="19" n="Tring Sport 4 HD"/>
-			<S i="14c8" f="1" s="0" t="19" n="Tring Sport 5 HD"/>
+			<S i="1306" f="4" s="0" t="19" n="Vizion Plus HD"/>
+			<S i="13d8" f="4" s="0" t="19" n="Klan Kosova HD"/>
+			<S i="13f6" f="1" s="0" t="19" n="BB VIP Kosova 1"/>
+			<S i="1414" f="1" s="0" t="19" n="BB VIP Kosova 2"/>
+			<S i="14aa" f="4" s="0" t="19" n="Tring Sport 4 HD"/>
+			<S i="14c8" f="4" s="0" t="19" n="Tring Sport 5 HD"/>
 		</TS>
-		<TS id="526c" on="016e" frq="10928000" inv="2" sr="30000000" fec="10" pol="0" mod="9" sys="1">
+		<TS id="526c" on="016e" frq="10928000" inv="2" sr="30000000" fec="2" pol="0" mod="9" sys="1">
 			<S i="044d" f="4" s="1" t="16" n="Viasat Nature SD"/>
 			<S i="044e" f="4" s="1" t="16" n="Viasat Explore SD"/>
 			<S i="044f" f="4" s="1" t="16" n="Viasat History SD"/>
@@ -223,7 +226,7 @@
 			<S i="04c0" f="4" s="1" t="1f" n="Disney Channel"/>
 			<S i="04c1" f="4" s="1" t="1f" n="Film +"/>
 			<S i="04c2" f="4" s="1" t="16" n="Disney Channel"/>
-			<S i="04c3" f="1" s="1" t="1f" n="TLC"/>
+			<S i="04c3" f="4" s="1" t="1f" n="TLC"/>
 			<S i="04c5" f="4" s="1" t="1f" n="JOJ Cinema HD"/>
 			<S i="04c6" f="4" s="1" t="1f" n="National Geographic Channel"/>
 			<S i="04c7" f="4" s="1" t="1f" n="Nickelodeon"/>
@@ -367,7 +370,7 @@
 			<S i="0066" f="2" s="0" t="2" n="Studio 99"/>
 			<S i="0067" f="4" s="0" t="16" n="MINIMAX"/>
 			<S i="0073" f="2" s="0" t="19" n="Fashion TV HD"/>
-			<S i="0074" f="4" s="0" t="16" n="Duga Plus"/>
+			<S i="0074" f="2" s="0" t="16" n="Duga Plus"/>
 			<S i="0076" f="4" s="0" t="16" n="AMC Balkan"/>
 			<S i="0084" f="4" s="0" t="2" n="RM Hungary"/>
 		</TS>
@@ -443,8 +446,8 @@
 			<S i="007d" f="4" s="0" t="1" n="Dorcel"/>
 			<S i="007e" f="4" s="0" t="1" n="Nasa TV"/>
 			<S i="007f" f="4" s="0" t="1" n="BN Music"/>
-			<S i="0080" f="1" s="0" t="1" n="Arena Premium 4 HD"/>
-			<S i="0081" f="1" s="0" t="1" n="Dokumentarna TV"/>
+			<S i="0080" f="4" s="0" t="1" n="Arena Premium 4 HD"/>
+			<S i="0081" f="4" s="0" t="1" n="Dokumentarna TV"/>
 		</TS>
 		<TS id="9fc4" on="016e" frq="11387000" inv="2" sr="32000000" fec="3" pol="0" mod="9" sys="1">
 			<S i="0673" f="4" s="1" t="1" n="SK Fight"/>
@@ -469,7 +472,7 @@
 			<S i="0688" f="4" s="1" t="1" n="Nova BH HD"/>
 			<S i="0689" f="4" s="1" t="1" n="STAR Channel HD"/>
 			<S i="068a" f="4" s="1" t="1" n="SK 3 HR"/>
-			<S i="068b" f="1" s="1" t="1" n="Star Channel HD"/>
+			<S i="068b" f="4" s="1" t="1" n="Star Channel HD"/>
 		</TS>
 		<TS id="a028" on="016e" frq="11429000" inv="2" sr="28330000" fec="10" pol="1" mod="9" sys="1">
 			<S i="1195" f="4" s="0" t="1" n="Arena Premium 2 HD"/>
@@ -496,7 +499,7 @@
 			<S i="11aa" f="4" s="0" t="1" n="Radio BG2"/>
 			<S i="11ab" f="4" s="0" t="1" n="Radio Beograd 202"/>
 		</TS>
-		<TS id="c3b4" on="016e" frq="11471000" inv="2" sr="30000000" fec="3" pol="0" mod="9" sys="1">
+		<TS id="c3b4" on="016e" frq="11471000" inv="2" sr="30000000" fec="2" pol="0" mod="9" sys="1">
 			<S i="0353" f="4" s="1" t="1" n="Prva"/>
 			<S i="0354" f="4" s="1" t="1" n="Prva Plus"/>
 			<S i="0355" f="4" s="1" t="1" n="Happy"/>
@@ -516,13 +519,13 @@
 			<S i="036a" f="4" s="1" t="1" n="Arena Premium 4"/>
 			<S i="036b" f="4" s="1" t="1" n="RTV 2"/>
 			<S i="036c" f="4" s="1" t="1" n="IDJ TV HD"/>
-			<S i="036d" f="1" s="1" t="1" n="SLO 1 HD"/>
-			<S i="036e" f="1" s="1" t="1" n="SLO 2 HD"/>
-			<S i="036f" f="1" s="1" t="1" n="SLO 3 HD"/>
-			<S i="0370" f="1" s="1" t="2" n="Raslo Prvi"/>
-			<S i="0371" f="1" s="1" t="2" n="Raslo Val 202"/>
-			<S i="0372" f="1" s="1" t="2" n="Raslo Ars"/>
-			<S i="0373" f="1" s="1" t="2" n="Raslo Radio Si"/>
+			<S i="036d" f="4" s="1" t="1" n="SLO 1 HD"/>
+			<S i="036e" f="4" s="1" t="1" n="SLO 2 HD"/>
+			<S i="036f" f="4" s="1" t="1" n="SLO 3 HD"/>
+			<S i="0370" f="4" s="1" t="2" n="Raslo Prvi"/>
+			<S i="0371" f="4" s="1" t="2" n="Raslo Val 202"/>
+			<S i="0372" f="4" s="1" t="2" n="Raslo Ars"/>
+			<S i="0373" f="4" s="1" t="2" n="Raslo Radio Si"/>
 			<S i="0383" f="4" s="1" t="1" n="Test"/>
 		</TS>
 		<TS id="c418" on="016e" frq="11471000" inv="2" sr="30000000" fec="5" pol="1" mod="9" sys="1">
@@ -533,7 +536,7 @@
 			<S i="025d" f="4" s="1" t="19" n="Premium HD"/>
 			<S i="025e" f="4" s="1" t="19" n="Eurosport 1 HD"/>
 			<S i="025f" f="4" s="1" t="19" n="Eurosport 1 HD"/>
-			<S i="0260" f="1" s="1" t="19" n="Arena Sport 1 HD"/>
+			<S i="0260" f="4" s="1" t="19" n="Arena Sport 1 HD"/>
 			<S i="0261" f="4" s="1" t="19" n="RiK TV HD"/>
 			<S i="0262" f="4" s="1" t="1f" n="FunBox UHD"/>
 			<S i="0263" f="4" s="1" t="19" n="Love Nature HD"/>
@@ -542,7 +545,7 @@
 			<S i="0266" f="4" s="0" t="2" n="Radio POS"/>
 			<S i="0267" f="4" s="0" t="2" n="Radio Osttirol"/>
 			<S i="0268" f="4" s="0" t="19" n="JOJ Sport 2 HD"/>
-			<S i="0269" f="1" s="1" t="16" n="Óčko"/>
+			<S i="0269" f="4" s="1" t="16" n="Óčko"/>
 			<S i="026d" f="4" s="1" t="16" n="Baby TV"/>
 			<S i="026e" f="4" s="1" t="19" n="Investigation Discovery HD"/>
 			<S i="026f" f="4" s="1" t="16" n="Duck TV"/>
@@ -573,13 +576,13 @@
 			<S i="0042" f="2" s="1" t="1" n="UNK (0x0001_0x0042)"/>
 			<S i="0046" f="4" s="1" t="16" n="Disney Junior."/>
 			<S i="0049" f="4" s="1" t="16" n="NickJr CRO."/>
-			<S i="0052" f="1" s="1" t="16" n="Pickbox 2."/>
+			<S i="0052" f="4" s="1" t="16" n="Pickbox 2."/>
 			<S i="006c" f="4" s="1" t="19" n="Arena Sport 3 HD."/>
 			<S i="0096" f="4" s="1" t="16" n="Jugoton TV."/>
 			<S i="0097" f="2" s="1" t="1" n="UNK (0x0001_0x0097)"/>
 			<S i="009a" f="2" s="0" t="16" n="Aurora TV."/>
 			<S i="00d9" f="4" s="1" t="19" n="MAXSport 1."/>
-			<S i="0352" f="1" s="0" t="16" n="Aurora TV."/>
+			<S i="0352" f="4" s="0" t="16" n="Aurora TV."/>
 			<S i="0371" f="2" s="0" t="1" n="SLO1 HD"/>
 			<S i="0372" f="2" s="0" t="1" n="SLO2 HD"/>
 			<S i="0373" f="2" s="0" t="1" n="SLO3 HD"/>
@@ -611,7 +614,7 @@
 			<S i="001a" f="4" s="0" t="2" n="Radio Romania International 2"/>
 			<S i="001b" f="4" s="0" t="2" n="Radio Romania International 3"/>
 		</TS>
-		<TS id="c544" on="016e" frq="11554000" inv="2" sr="30000000" fec="5" pol="0" mod="0" sys="1">
+		<TS id="c544" on="016e" frq="11554000" inv="2" sr="30000000" fec="3" pol="0" mod="9" sys="1">
 			<S i="06d7" f="4" s="1" t="1" n="RTS 1 HD"/>
 			<S i="06d8" f="4" s="1" t="1" n="RTS 2 HD"/>
 			<S i="06da" f="4" s="1" t="1" n="B92"/>
@@ -629,7 +632,7 @@
 			<S i="06ea" f="4" s="1" t="1" n="Planet TV"/>
 			<S i="06ec" f="4" s="1" t="1" n="STAR Crime HD"/>
 			<S i="06ed" f="4" s="1" t="1" n="24Kitchen HD"/>
-			<S i="06ee" f="1" s="1" t="1" n="24Kitchen HD"/>
+			<S i="06ee" f="4" s="1" t="1" n="24Kitchen HD"/>
 			<S i="1770" f="4" s="0" t="c" n="unknown (0xC544_0x1770)"/>
 			<S i="1771" f="4" s="0" t="c" n="unknown (0xC544_0x1771)"/>
 			<S i="1772" f="4" s="0" t="c" n="unknown (0xC544_0x1772)"/>
@@ -638,7 +641,7 @@
 			<S i="17d6" f="4" s="0" t="c" n="unknown (0xC544_0x17D6)"/>
 			<S i="1838" f="4" s="0" t="c" n="unknown (0xC544_0x1838)"/>
 			<S i="1839" f="4" s="0" t="c" n="unknown (0xC544_0x1839)"/>
-			<S i="183a" f="1" s="0" t="c" n="unknown (0xC544_0x183A)"/>
+			<S i="183a" f="4" s="0" t="c" n="unknown (0xC544_0x183A)"/>
 		</TS>
 		<TS id="c5a8" on="016e" frq="11554000" inv="2" sr="30000000" fec="5" pol="1" mod="9" sys="1">
 			<S i="0709" f="4" s="1" t="19" n="Good Times HD"/>
@@ -855,8 +858,8 @@
 			<S i="05b8" f="4" s="1" t="1" n="IDJ Kids HD"/>
 			<S i="05b9" f="4" s="1" t="1" n="SciFi HD"/>
 			<S i="05ba" f="4" s="0" t="1" n="N1 HD"/>
-			<S i="05bb" f="1" s="1" t="1" n="STAR Movies HD"/>
-			<S i="05bc" f="1" s="1" t="1" n="STAR Life HD"/>
+			<S i="05bb" f="4" s="1" t="1" n="STAR Movies HD"/>
+			<S i="05bc" f="4" s="1" t="1" n="STAR Life HD"/>
 		</TS>
 		<TS id="145c" on="0005" frq="12517000" inv="2" sr="19368000" fec="2" pol="1" mod="0" sys="1">
 			<S i="1db1" f="4" s="1" t="1" n="PRO TV"/>
@@ -868,22 +871,22 @@
 			<S i="1dba" f="4" s="1" t="1" n="TEST HD"/>
 		</TS>
 		<TS id="0001" on="016e" frq="12522000" inv="2" sr="10833000" fec="10" pol="1" mod="9" sys="1">
-			<S i="006e" f="1" s="0" t="19" n="RTSH SAT HD"/>
-			<S i="008c" f="1" s="0" t="19" n="RTSH 24 HD"/>
-			<S i="0096" f="1" s="0" t="16" n="RTSH Shqip"/>
-			<S i="00a0" f="1" s="0" t="16" n="RTSH Muzike"/>
-			<S i="00aa" f="1" s="0" t="2" n="Radio Tirana 1"/>
-			<S i="00b4" f="1" s="0" t="2" n="Radio Tirana 2"/>
-			<S i="00be" f="1" s="0" t="2" n="Radio Tirana Internacional"/>
-			<S i="00c8" f="1" s="0" t="2" n="Radio Tirana Klasik"/>
-			<S i="00d2" f="1" s="0" t="2" n="Radio Kukesi"/>
-			<S i="00dc" f="1" s="0" t="2" n="Radio Tirana Jazz"/>
-			<S i="00e6" f="1" s="0" t="2" n="Radio Tirana 3"/>
-			<S i="00f0" f="1" s="0" t="19" n="RTSH Shkolle HD"/>
-			<S i="00fa" f="1" s="0" t="2" n="Radio Korca"/>
-			<S i="0104" f="1" s="0" t="2" n="Radio Gjirokastra"/>
-			<S i="010e" f="1" s="0" t="2" n="Radio Shkodra"/>
-			<S i="0118" f="1" s="0" t="2" n="Radio Tirana Femiije"/>
+			<S i="006e" f="4" s="0" t="19" n="RTSH SAT HD"/>
+			<S i="008c" f="4" s="0" t="19" n="RTSH 24 HD"/>
+			<S i="0096" f="4" s="0" t="16" n="RTSH Shqip"/>
+			<S i="00a0" f="4" s="0" t="16" n="RTSH Muzike"/>
+			<S i="00aa" f="4" s="0" t="2" n="Radio Tirana 1"/>
+			<S i="00b4" f="4" s="0" t="2" n="Radio Tirana 2"/>
+			<S i="00be" f="4" s="0" t="2" n="Radio Tirana Internacional"/>
+			<S i="00c8" f="4" s="0" t="2" n="Radio Tirana Klasik"/>
+			<S i="00d2" f="4" s="0" t="2" n="Radio Kukesi"/>
+			<S i="00dc" f="4" s="0" t="2" n="Radio Tirana Jazz"/>
+			<S i="00e6" f="4" s="0" t="2" n="Radio Tirana 3"/>
+			<S i="00f0" f="4" s="0" t="19" n="RTSH Shkolle HD"/>
+			<S i="00fa" f="4" s="0" t="2" n="Radio Korca"/>
+			<S i="0104" f="4" s="0" t="2" n="Radio Gjirokastra"/>
+			<S i="010e" f="4" s="0" t="2" n="Radio Shkodra"/>
+			<S i="0118" f="4" s="0" t="2" n="Radio Tirana Femiije"/>
 		</TS>
 		<TS id="14b4" on="2064" frq="12537000" inv="2" sr="13917000" fec="3" pol="1" mod="0" pli="3" plc="210115" plm="1" sys="12">
 			<S i="0002" f="4" s="0" t="1" n="bTV"/>
@@ -901,9 +904,9 @@
 			<S i="0010" f="4" s="0" t="1" n="Alfa Omega TV"/>
 		</TS>
 		<TS id="427e" on="016e" frq="12568000" inv="2" sr="16664000" fec="2" pol="1" mod="0" sys="1">
-			<S i="0a36" f="1" s="0" t="2" n="Radio Trinitas"/>
-			<S i="0a37" f="1" s="0" t="1" n="Credo TV"/>
-			<S i="0a38" f="1" s="0" t="1" n="Alfa Omega TV"/>
+			<S i="0a36" f="4" s="0" t="2" n="Radio Trinitas"/>
+			<S i="0a37" f="4" s="0" t="1" n="Credo TV"/>
+			<S i="0a38" f="4" s="0" t="1" n="Alfa Omega TV"/>
 		</TS>
 		<TS id="0a78" on="0001" frq="12593000" inv="2" sr="2500000" fec="2" pol="1" mod="0" sys="0">
 			<S i="0001" f="4" s="0" t="1" n="DM-SAT"/>
@@ -1033,82 +1036,86 @@
 			<S i="1f54" f="4" s="0" t="1" n="8020 Emaus"/>
 		</TS>
 		<TS id="0001" on="0001" frq="12682000" inv="2" sr="7425000" fec="2" pol="0" mod="9" sys="1">
-			<S i="041a" f="1" s="0" t="1" n="1050 Kielce SuperNova"/>
-			<S i="042e" f="1" s="0" t="1" n="1070 Krakow SuperNova"/>
-			<S i="044c" f="1" s="0" t="1" n="1100 Lodz SuperNova"/>
-			<S i="0460" f="1" s="0" t="1" n="1120 Opole SuperNova"/>
-			<S i="047e" f="1" s="0" t="1" n="1150 Torun SuperNova"/>
-			<S i="0492" f="1" s="0" t="1" n="1170 Gdansk SuperNova"/>
-			<S i="049c" f="1" s="0" t="1" n="1180 Wroclaw SuperNova"/>
-			<S i="04d8" f="1" s="0" t="1" n="1240 Rzeszow SuperNova"/>
-			<S i="04ec" f="1" s="0" t="1" n="1260 Szczecin SuperNova"/>
-			<S i="050a" f="1" s="0" t="1" n="1290 Nowy-Sacz SuperNova"/>
-			<S i="055a" f="1" s="0" t="1" n="1370 Stalowa-Wola SuperNova"/>
-			<S i="0564" f="1" s="0" t="1" n="1380 Warszawa SuperNova"/>
-			<S i="056e" f="1" s="0" t="1" n="1390 Biala-Podlaska SuperNova"/>
-			<S i="05c8" f="1" s="0" t="1" n="1480 Jelenia-Gora SuperNova"/>
-			<S i="05e6" f="1" s="0" t="1" n="1510 Trzebnica SuperNova"/>
-			<S i="05fa" f="1" s="0" t="1" n="1530 Paprotnia SuperNova"/>
-			<S i="07d0" f="1" s="0" t="2" n="2000 ESKA SES"/>
-			<S i="07da" f="1" s="0" t="1" n="2010 Belchatow ESKA"/>
-			<S i="07e4" f="1" s="0" t="1" n="2020 Bialystok ESKA"/>
-			<S i="07ee" f="1" s="0" t="1" n="2030 Bydgoszcz ESKA"/>
-			<S i="07f8" f="1" s="0" t="1" n="2040 Gorzow ESKA"/>
-			<S i="0802" f="1" s="0" t="1" n="2050 Kielce ESKA"/>
-			<S i="080c" f="1" s="0" t="1" n="2060 Siedlce ESKA"/>
-			<S i="0816" f="1" s="0" t="1" n="2070 Krakow ESKA"/>
-			<S i="0820" f="1" s="0" t="1" n="2080 Leszno ESKA"/>
-			<S i="082a" f="1" s="0" t="1" n="2090 Pila ESKA"/>
-			<S i="0834" f="1" s="0" t="1" n="2100 Lodz ESKA"/>
-			<S i="083e" f="1" s="0" t="1" n="2110 Olsztyn ESKA"/>
-			<S i="0848" f="1" s="0" t="1" n="2120 Opole ESKA"/>
-			<S i="0852" f="1" s="0" t="1" n="2130 Lublin ESKA"/>
-			<S i="085c" f="1" s="0" t="1" n="2140 Poznan ESKA"/>
-			<S i="0866" f="1" s="0" t="1" n="2150 Torun ESKA"/>
-			<S i="0870" f="1" s="0" t="1" n="2160 Tarnow ESKA"/>
-			<S i="087a" f="1" s="0" t="1" n="2170 Trojmiasto ESKA"/>
-			<S i="0884" f="1" s="0" t="1" n="2180 Wroclaw ESKA"/>
-			<S i="088e" f="1" s="0" t="1" n="2190 Zielona-Gora ESKA"/>
-			<S i="0898" f="1" s="0" t="1" n="2200 Ostrow ESKA"/>
-			<S i="08a2" f="1" s="0" t="1" n="2210 Radom ESKA"/>
-			<S i="08ac" f="1" s="0" t="1" n="2220 Slask ESKA"/>
-			<S i="08b6" f="1" s="0" t="1" n="2230 Zamosc ESKA"/>
-			<S i="08c0" f="1" s="0" t="1" n="2240 Rzeszow ESKA"/>
-			<S i="08ca" f="1" s="0" t="1" n="2250 Plock ESKA"/>
-			<S i="08d4" f="1" s="0" t="1" n="2260 Szczecin ESKA"/>
-			<S i="08de" f="1" s="0" t="1" n="2270 Koszalin ESKA"/>
-			<S i="08fc" f="1" s="0" t="1" n="2300 Beskidy/Zywiec ESKA"/>
-			<S i="0906" f="1" s="0" t="1" n="2310 Szczecinek ESKA"/>
-			<S i="0910" f="1" s="0" t="1" n="2320 Przemysl ESKA"/>
-			<S i="091a" f="1" s="0" t="1" n="2330 Malopolska ESKA"/>
-			<S i="0938" f="1" s="0" t="1" n="2360 Krasnik ESKA"/>
-			<S i="094c" f="1" s="0" t="1" n="2380 Warszawa ESKA"/>
-			<S i="0960" f="1" s="0" t="1" n="2400 Starachowice ESKA"/>
-			<S i="0974" f="1" s="0" t="1" n="2420 Zary ESKA"/>
-			<S i="097e" f="1" s="0" t="1" n="2430 Elblag ESKA"/>
-			<S i="0988" f="1" s="0" t="1" n="2440 Ilawa ESKA"/>
-			<S i="0992" f="1" s="0" t="1" n="2450 Grudziadz ESKA"/>
-			<S i="099c" f="1" s="0" t="1" n="2460 Lomza ESKA"/>
-			<S i="09b0" f="1" s="0" t="1" n="2480 JG-Wroclaw ESKA"/>
-			<S i="09c4" f="1" s="0" t="1" n="2500 Ostrzeszow ESKA"/>
-			<S i="09d8" f="1" s="0" t="1" n="2520 Braniewo ESKA"/>
-			<S i="09ec" f="1" s="0" t="1" n="2540 Suwalki ESKA"/>
-			<S i="0a0a" f="1" s="0" t="1" n="2570 Poludnie ESKA"/>
-			<S i="0be0" f="1" s="0" t="1" n="3040 Gorzow VOX"/>
-			<S i="0c44" f="1" s="0" t="1" n="3140 Poznan VOX"/>
-			<S i="0c8a" f="1" s="0" t="1" n="3210 Radom VOX"/>
-			<S i="0f96" f="1" s="0" t="1" n="3990 VOX"/>
-			<S i="0fa0" f="1" s="0" t="2" n="4000 PLUS SES"/>
-			<S i="0fe6" f="1" s="0" t="1" n="4070 Krakow PLUS"/>
-			<S i="1004" f="1" s="0" t="1" n="4100 Lodz PLUS"/>
-			<S i="100e" f="1" s="0" t="1" n="4110 Olsztyn PLUS"/>
-			<S i="1022" f="1" s="0" t="1" n="4130 Lublin PLUS"/>
-			<S i="10ae" f="1" s="0" t="1" n="4270 Koszalin PLUS"/>
-			<S i="10f4" f="1" s="0" t="1" n="4340 Podhale PLUS"/>
-			<S i="1504" f="1" s="0" t="1" n="5380 Warszawa ERock"/>
-			<S i="1766" f="1" s="0" t="1" n="5990 ERock"/>
-			<S i="1f4a" f="1" s="0" t="1" n="8010 Radio Rodzina"/>
-			<S i="1f54" f="1" s="0" t="1" n="8020 Emaus"/>
+			<S i="0244" f="1" s="0" t="1" n="8580 Slupsk"/>
+			<S i="024e" f="1" s="0" t="1" n="8590 Tomaszow"/>
+			<S i="0258" f="1" s="0" t="1" n="8600 Zyrardow"/>
+			<S i="0262" f="1" s="0" t="1" n="8610 Wolomin"/>
+			<S i="041a" f="4" s="0" t="1" n="1050 Kielce SuperNova"/>
+			<S i="042e" f="4" s="0" t="1" n="1070 Krakow SuperNova"/>
+			<S i="044c" f="4" s="0" t="1" n="1100 Lodz SuperNova"/>
+			<S i="0460" f="4" s="0" t="1" n="1120 Opole SuperNova"/>
+			<S i="047e" f="4" s="0" t="1" n="1150 Torun SuperNova"/>
+			<S i="0492" f="4" s="0" t="1" n="1170 Gdansk SuperNova"/>
+			<S i="049c" f="4" s="0" t="1" n="1180 Wroclaw SuperNova"/>
+			<S i="04d8" f="4" s="0" t="1" n="1240 Rzeszow SuperNova"/>
+			<S i="04ec" f="4" s="0" t="1" n="1260 Szczecin SuperNova"/>
+			<S i="050a" f="4" s="0" t="1" n="1290 Nowy-Sacz SuperNova"/>
+			<S i="055a" f="4" s="0" t="1" n="1370 Stalowa-Wola SuperNova"/>
+			<S i="0564" f="4" s="0" t="1" n="1380 Warszawa SuperNova"/>
+			<S i="056e" f="4" s="0" t="1" n="1390 Biala-Podlaska SuperNova"/>
+			<S i="05c8" f="4" s="0" t="1" n="1480 Jelenia-Gora SuperNova"/>
+			<S i="05e6" f="4" s="0" t="1" n="1510 Trzebnica SuperNova"/>
+			<S i="05fa" f="4" s="0" t="1" n="1530 Paprotnia SuperNova"/>
+			<S i="07d0" f="3" s="0" t="2" n="2000 ESKA SES"/>
+			<S i="07da" f="4" s="0" t="1" n="2010 Belchatow ESKA"/>
+			<S i="07e4" f="4" s="0" t="1" n="2020 Bialystok ESKA"/>
+			<S i="07ee" f="4" s="0" t="1" n="2030 Bydgoszcz ESKA"/>
+			<S i="07f8" f="4" s="0" t="1" n="2040 Gorzow ESKA"/>
+			<S i="0802" f="4" s="0" t="1" n="2050 Kielce ESKA"/>
+			<S i="080c" f="4" s="0" t="1" n="2060 Siedlce ESKA"/>
+			<S i="0816" f="4" s="0" t="1" n="2070 Krakow ESKA"/>
+			<S i="0820" f="4" s="0" t="1" n="2080 Leszno ESKA"/>
+			<S i="082a" f="4" s="0" t="1" n="2090 Pila ESKA"/>
+			<S i="0834" f="4" s="0" t="1" n="2100 Lodz ESKA"/>
+			<S i="083e" f="4" s="0" t="1" n="2110 Olsztyn ESKA"/>
+			<S i="0848" f="4" s="0" t="1" n="2120 Opole ESKA"/>
+			<S i="0852" f="4" s="0" t="1" n="2130 Lublin ESKA"/>
+			<S i="085c" f="4" s="0" t="1" n="2140 Poznan ESKA"/>
+			<S i="0866" f="4" s="0" t="1" n="2150 Torun ESKA"/>
+			<S i="0870" f="4" s="0" t="1" n="2160 Tarnow ESKA"/>
+			<S i="087a" f="4" s="0" t="1" n="2170 Trojmiasto ESKA"/>
+			<S i="0884" f="4" s="0" t="1" n="2180 Wroclaw ESKA"/>
+			<S i="088e" f="4" s="0" t="1" n="2190 Zielona-Gora ESKA"/>
+			<S i="0898" f="4" s="0" t="1" n="2200 Ostrow ESKA"/>
+			<S i="08a2" f="4" s="0" t="1" n="2210 Radom ESKA"/>
+			<S i="08ac" f="4" s="0" t="1" n="2220 Slask ESKA"/>
+			<S i="08b6" f="4" s="0" t="1" n="2230 Zamosc ESKA"/>
+			<S i="08c0" f="4" s="0" t="1" n="2240 Rzeszow ESKA"/>
+			<S i="08ca" f="4" s="0" t="1" n="2250 Plock ESKA"/>
+			<S i="08d4" f="4" s="0" t="1" n="2260 Szczecin ESKA"/>
+			<S i="08de" f="4" s="0" t="1" n="2270 Koszalin ESKA"/>
+			<S i="08fc" f="4" s="0" t="1" n="2300 Beskidy/Zywiec ESKA"/>
+			<S i="0906" f="4" s="0" t="1" n="2310 Szczecinek ESKA"/>
+			<S i="0910" f="4" s="0" t="1" n="2320 Przemysl ESKA"/>
+			<S i="091a" f="4" s="0" t="1" n="2330 Malopolska ESKA"/>
+			<S i="0938" f="4" s="0" t="1" n="2360 Krasnik ESKA"/>
+			<S i="094c" f="4" s="0" t="1" n="2380 Warszawa ESKA"/>
+			<S i="0960" f="4" s="0" t="1" n="2400 Starachowice ESKA"/>
+			<S i="0974" f="4" s="0" t="1" n="2420 Zary ESKA"/>
+			<S i="097e" f="4" s="0" t="1" n="2430 Elblag ESKA"/>
+			<S i="0988" f="4" s="0" t="1" n="2440 Ilawa ESKA"/>
+			<S i="0992" f="4" s="0" t="1" n="2450 Grudziadz ESKA"/>
+			<S i="099c" f="4" s="0" t="1" n="2460 Lomza ESKA"/>
+			<S i="09b0" f="4" s="0" t="1" n="2480 JG-Wroclaw ESKA"/>
+			<S i="09c4" f="4" s="0" t="1" n="2500 Ostrzeszow ESKA"/>
+			<S i="09d8" f="4" s="0" t="1" n="2520 Braniewo ESKA"/>
+			<S i="09ec" f="4" s="0" t="1" n="2540 Suwalki ESKA"/>
+			<S i="0a0a" f="4" s="0" t="1" n="2570 Poludnie ESKA"/>
+			<S i="0be0" f="4" s="0" t="1" n="3040 Gorzow VOX"/>
+			<S i="0c44" f="4" s="0" t="1" n="3140 Poznan VOX"/>
+			<S i="0c8a" f="4" s="0" t="1" n="3210 Radom VOX"/>
+			<S i="0f96" f="4" s="0" t="1" n="3990 VOX"/>
+			<S i="0fa0" f="4" s="0" t="2" n="4000 PLUS SES"/>
+			<S i="0fe6" f="4" s="0" t="1" n="4070 Krakow PLUS"/>
+			<S i="1004" f="4" s="0" t="1" n="4100 Lodz PLUS"/>
+			<S i="100e" f="4" s="0" t="1" n="4110 Olsztyn PLUS"/>
+			<S i="1022" f="4" s="0" t="1" n="4130 Lublin PLUS"/>
+			<S i="10ae" f="4" s="0" t="1" n="4270 Koszalin PLUS"/>
+			<S i="10f4" f="4" s="0" t="1" n="4340 Podhale PLUS"/>
+			<S i="1504" f="4" s="0" t="1" n="5380 Warszawa ERock"/>
+			<S i="1766" f="4" s="0" t="1" n="5990 ERock"/>
+			<S i="1f4a" f="4" s="0" t="1" n="8010 Radio Rodzina"/>
+			<S i="1f54" f="4" s="0" t="1" n="8020 Emaus"/>
 		</TS>
 		<TS id="0001" on="0001" frq="12693000" inv="2" sr="2222000" fec="4" pol="0" mod="0" sys="1">
 			<S i="0001" f="4" s="0" t="1" n="EPQ C1"/>
